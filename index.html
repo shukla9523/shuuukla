@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0221">
+  <meta name="description" content="Akash ka dil se sorry... Will you forgive me, Pummy?">
+  <title>For Pummy ❤️ — Will You Forgive Me?</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div id="stars"></div>
+  </div>
+
+  <!-- Clickable floating hearts layer (on top, above screens) -->
+  <div id="floatHearts" aria-hidden="true"></div>
+
+  <!-- Mood indicator -->
+  <div class="mood-badge">Akash's current mood: <span class="mood-heart">99%</span> Sorry 🥺</div>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <section class="screen active" id="screen-loading">
+    <div class="loader-content">
+      <div class="loading-heart">💌</div>
+      <h1 class="loader-title">Loading apology...</h1>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <p id="progressText" class="progress-text">0%</p>
+      <p id="loadingDone" class="loading-done hidden">Okay... I am officially sorry. 😭❤️</p>
+      <button id="enterBtn" type="button" class="btn primary hidden">Enter ❤️</button>
+    </div>
+  </section>
+
+  <!-- ============ INTRO SCREEN ============ -->
+  <section class="screen" id="screen-intro">
+    <div class="intro-inner">
+      <h1 id="introLine1" class="intro-line"></h1>
+      <h2 id="introLine2" class="intro-line intro-sub"></h2>
+      <h2 id="introLine3" class="intro-line intro-question"></h2>
+      <div id="glowHeart" class="glow-heart hidden">❤️</div>
+      <button id="startBtn" type="button" class="btn primary hidden">Start ❤️</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 1 — CONFESSION ============ -->
+  <section class="screen" id="screen-confession">
+    <div class="confession-inner glass">
+      <div id="brokenHeart" class="broken-heart hidden">💔</div>
+      <div id="confLines" class="conf-lines"></div>
+      <button id="confContinue" type="button" class="btn primary hidden">Continue...</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 2 — MEMORIES ============ -->
+  <section class="screen" id="screen-memories">
+    <div class="memories-inner">
+      <h2 class="mem-title serif">Meri favourite memories... 🥹</h2>
+      <div class="timeline">
+        <div class="memory">
+          <div class="memory-emoji">❤️</div>
+          <div class="memory-card">
+            <div class="memory-date">18 June 2026 ❤️</div>
+            <p class="memory-text">Library mein hum pehli baar mile the.</p>
+          </div>
+        </div>
+        <div class="memory">
+          <div class="memory-emoji">🥭</div>
+          <div class="memory-card">
+            <div class="memory-date">That Mango Moment 🥭</div>
+            <p class="memory-text">Jab maine tumhe pehli baar aam khate hue dekha tha.</p>
+          </div>
+        </div>
+        <div class="memory">
+          <div class="memory-emoji">😂</div>
+          <div class="memory-card">
+            <div class="memory-date">Your Famous Warning 😂</div>
+            <p class="memory-text">"Tum 2.5 month baad mujhe bhul jaoge."</p>
+          </div>
+        </div>
+      </div>
+      <p id="memMessage" class="mem-message hidden serif">
+        Par Pummy...<br>main tumhe bhoolne ka plan nahi bana raha.
+      </p>
+      <div id="memHearts" class="mem-hearts hidden">❤️ 💖 💕 💘 💗 ❤️</div>
+      <button id="memContinue" type="button" class="btn primary hidden">Ek aur baat ❤️</button>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 3 — APOLOGY LETTER ============ -->
+  <section class="screen" id="screen-apology">
+    <div class="apology-inner">
+      <div id="letterCard" class="letter hidden">
+        <h1 class="letter-heading">Sorry Pummy...</h1>
+        <div class="letter-body">
+          <p>Pummy,</p>
+          <p>main tumhara birthday wish karna bhul gaya.</p>
+          <p>Mujhe pata hai sirf "sorry" bol dene se<br>meri galti chhoti nahi ho jayegi.</p>
+          <p>Tumhara birthday tumhare liye special tha<br>aur main us din tumhe woh happiness nahi de paya<br>jo mujhe deni chahiye thi.</p>
+          <p>Sach bolun toh<br>iska guilt mujhe hamesha rahega.</p>
+          <p>Kaash main woh din wapas la pata...</p>
+          <p>Par jo ho gaya,<br>use change nahi kar sakta.</p>
+          <p>Bas ek cheez promise kar sakta hoon.</p>
+        </div>
+        <div class="reveal-lines">
+          <p class="reveal-line">Ab 19 aur 20 August<br>dono din tumhara birthday hoga. ❤️</p>
+          <p class="reveal-line">20 August ko specially<br>main tumhara birthday manaunga.</p>
+          <p class="reveal-line big">Ab pure life tera birthday manaunga.<br>Yahi meri saza hai. ❤️</p>
+        </div>
+        <div class="letter-ps">PS: Punjabi song ready rakhna... 🎵❤️</div>
+        <div class="letter-sign">— Akash</div>
+      </div>
+      <div class="apology-actions hidden" id="apologyActions">
+        <button id="sorryBtn" type="button" class="btn ghost">Ek aur sorry kaho 🥺 <span class="sorry-count" id="sorryCount">0</span></button>
+        <button id="apologyContinue" type="button" class="btn primary">Aage badho ➡️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 4 — THE MAIN QUESTION ============ -->
+  <section class="screen" id="screen-question">
+    <div class="question-card glass" id="questionCard">
+      <h2 class="q-intro">Pummy...</h2>
+      <p class="q-sub">Ab ek last sawaal hai.</p>
+      <h1 class="big-question">Kya tum mujhe maaf kar dogi? 🥺❤️</h1>
+      <p id="plea" class="plea">Koi bhi jawab do... dil se ❤️</p>
+      <div class="btn-row">
+        <button id="yesBtn" type="button" class="btn yes">YES ❤️</button>
+        <button id="noBtn" type="button" class="btn no">NO 😤</button>
+      </div>
+      <button id="surpriseBtn" type="button" class="btn ghost hidden">Open Your Surprise 💌</button>
+    </div>
+  </section>
+
+  <!-- ============ YES CELEBRATION ============ -->
+  <section class="screen" id="screen-yes">
+    <div class="yes-inner">
+      <h1 id="yesTitle" class="yes-title"></h1>
+      <div id="yesLines"></div>
+      <p id="dealLine" class="deal-line serif hidden">Deal? 🤝❤️</p>
+      <div class="btn-stack hidden" id="yesButtons">
+        <button id="surpriseMain" type="button" class="btn primary">One Last Surprise ✨</button>
+        <button id="surpriseAlt" type="button" class="btn ghost">Open Your Surprise 💌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL SURPRISE ============ -->
+  <section class="screen" id="screen-surprise">
+    <div class="cinema">
+      <div id="cinemaLines"></div>
+      <h1 id="cinemaTitle" class="happy-birthday hidden"></h1>
+      <div id="sorryLines"></div>
+      <div id="promiseCard" class="promise-card hidden">
+        <div class="promise-badge">MY PROMISE TO PUMMY ❤️</div>
+        <div class="promise-row"><span class="p-date">19 August</span><span class="p-dash">—</span><span class="p-label">Birthday 🎂</span></div>
+        <div class="promise-row"><span class="p-date">20 August</span><span class="p-dash">—</span><span class="p-label">Special Celebration ❤️</span></div>
+        <p class="promise-words">Har saal.<br>Har baar.<br>Pure life.</p>
+        <h2 class="promise-huge">Ab pure life tera birthday manaunga.</h2>
+        <p class="promise-saza">Yahi meri saza hai. ❤️</p>
+        <div class="promise-sign">— Akash</div>
+        <div class="promise-foot">Made with ❤️ by Akash</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cute character holding a sign -->
+  <div class="character" id="character" title="Plz forgive Akash 🥺">
+    <div class="char-sign">Please forgive Akash 🥺</div>
+    <div class="char-face">🥺</div>
+    <div class="char-body">❤️</div>
+  </div>
+
+  <!-- Hidden message button -->
+  <button id="hiddenMsgBtn" type="button" class="hidden-msg-btn" aria-label="Punjabi song?">🎵</button>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Particle layers -->
+  <div id="burstLayer" aria-hidden="true"></div>
+  <div id="confettiLayer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
